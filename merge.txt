@@ -1,1 +1,2 @@
 Première ligne de mon fichier
+Nouvelle ligne dans mon fichier

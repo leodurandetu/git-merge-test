@@ -1,1 +1,2 @@
 Première ligne de mon fichier
+Nouveau contenu à remplacer
